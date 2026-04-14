@@ -1,0 +1,46 @@
+{
+  "disease_name": "Potato Early Blight",
+  "disease_category": "Fungal",
+  "affected_plant": "Potato",
+  "short_description": "Early blight causes brown 'target-like' spots with rings on the lower potato leaves, slowly moving upward and turning the plant yellow.",
+  "detailed_explanation": {
+    "what_is_it": "Despite the name, 'early' blight usually shows up midway through the growing season. It attacks the foliage, slowly starving the plant of sunlight. If severe, it can also infect the potato tubers in the ground, causing them to rot in storage.",
+    "cause": "Caused by the fungus Alternaria solani.",
+    "how_it_spreads": "Spores live in old plant debris or in the soil. They are carried by wind or splashed by rain onto the lowest leaves of the potato plant, often infecting plants that are already stressed or older."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Dark brown or black spots that contain noticeable circles inside them (looking like a bullseye or target). The leaves around the spots turn yellow.",
+    "stem_symptoms": "Dark, sunken spots (lesions) may appear on the stems of the plant.",
+    "fruit_symptoms": "Potato tubers can develop dark, sunken, leathery spots on their skin, and the flesh directly underneath becomes dry, tough, and brown.",
+    "color_changes": "Starting from the bottom of the plant, the leaves turn stark yellow and dry up.",
+    "spots_patches_curling_wilting": "Bullseye spots with yellow halos."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Fungus: Alternaria solani)",
+    "weather_conditions": "Warm days mixed with very heavy morning dews or frequent, light rains.",
+    "soil_or_water_conditions": "Often attacks potatoes that are growing in poor, nutrient-deficient soil or plants suffering from drought stress."
+  },
+  "precautions": {
+    "steps_to_prevent": "Keep potato plants extremely healthy! Well-watered, well-fed potatoes are much less likely to get early blight.",
+    "proper_watering": "Water early in the day so the leaves dry before sunset. Use drip hoses instead of sprinklers.",
+    "soil_care": "Fertilize the soil appropriately during the growing season to prevent plant stress.",
+    "crop_rotation": "Do not plant potatoes (or tomatoes) in the same spot more than once every 3 years.",
+    "hygiene": "Remove all potato vines from the garden directly after harvest.",
+    "climate": "Common everywhere, but specifically triggered by alternating dry and wet weather."
+  },
+  "treatment": {
+    "organic": "Liquid copper fungicide or Serenade (a beneficial bacteria) sprayed preventatively.",
+    "chemical": "Fungicides containing Chlorothalonil or Mancozeb.",
+    "suggested_fungicides": ["Chlorothalonil", "Mancozeb", "Liquid Copper"],
+    "home_remedies": "Remove the infected lower leaves immediately to slow the upward climb.",
+    "step_by_step": [
+      "1. Inspect the bottom shaded leaves of the potato plants frequently.",
+      "2. Pluck off the first few leaves that show bullseye spots.",
+      "3. Begin applying a fungicide spray regimen every 7-10 days if the weather is highly variable.",
+      "4. Do not let the potatoes dry out; consistent watering prevents the stress that triggers this disease."
+    ]
+  },
+  "severity_level": "Medium",
+  "spread_risk": "Moderate",
+  "additional_farmer_tips": "The 'target spot' bullseye is the dead giveaway! Keep your potato plants happy with good fertilizer and consistent water, and they will usually fight this off by themselves."
+}

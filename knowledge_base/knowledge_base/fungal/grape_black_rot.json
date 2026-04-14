@@ -1,0 +1,46 @@
+{
+  "disease_name": "Grape Black Rot",
+  "disease_category": "Fungal",
+  "affected_plant": "Grape",
+  "short_description": "Grape black rot is a fungal disease that can quickly destroy entire clusters of grapes, turning them into hard, black, shriveled mummies.",
+  "detailed_explanation": {
+    "what_is_it": "Black rot is one of the most destructive diseases for grapes. It attacks the fruit, leaves, and vines. Once it enters a grape cluster, it can cause a total loss of the harvest if not controlled.",
+    "cause": "It is caused by the fungus Guignardia bidwellii.",
+    "how_it_spreads": "The fungus overwinters in infected, shriveled grapes (called 'mummies') left on the vine or on the ground. When spring rains arrive, these mummies release spores that are splashed or blown onto new, healthy growth."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Small, scattered circular spots on the leaves. They have dark brown borders and light tan centers.",
+    "stem_symptoms": "Black, elongated, sunken dead spots (lesions) appear on the new vine shoots.",
+    "fruit_symptoms": "Starts as a small, white 'bird's eye' dot on a soft, green grape. The whole grape rapidly turns brown, then shrivels up into a hard, black, raisin-like mummy that amazingly stays firmly attached to the bunch.",
+    "color_changes": "Grapes turn from green or purple to dark brown and completely black.",
+    "spots_patches_curling_wilting": "Tan patches on leaves; whole bunches of grapes turning black and shrinking."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Fungus: Guignardia bidwellii)",
+    "weather_conditions": "Warm and wet weather during the spring and early summer when the berries are forming.",
+    "soil_or_water_conditions": "Overcrowded vines that hold moisture in the air between the leaves."
+  },
+  "precautions": {
+    "steps_to_prevent": "During winter dormancy, completely strip the vine of any old mummified grapes and rake up the ground.",
+    "proper_watering": "Avoid overhead watering; use drip irrigation to keep the leaves and fruit clusters dry.",
+    "soil_care": "Keep the ground beneath the vines free of weeds to improve air drying.",
+    "crop_rotation": "Not applicable to permanent grape vines.",
+    "hygiene": "Aggressively prune the vines every winter to ensure sunlight can penetrate deep into the canopy and dry the morning dew.",
+    "climate": "Hot, humid summers are the highest risk environments for black rot."
+  },
+  "treatment": {
+    "organic": "Liquid copper fungicides applied as a strict preventative measure starting right when new growth appears.",
+    "chemical": "Fungicides containing Myclobutanil or Mancozeb are highly effective.",
+    "suggested_fungicides": ["Myclobutanil", "Mancozeb", "Liquid Copper"],
+    "home_remedies": "Cutting out the individually infected grapes from a bunch with scissors the moment a single white spot is seen.",
+    "step_by_step": [
+      "1. Practice rigorous winter clean-up; do not leave a single dead grape in the vineyard.",
+      "2. When new shoots are about 4 to 6 inches long in spring, begin applying a preventative spray.",
+      "3. Protect the vines heavily right before they bloom with flowers, and right after the tiny grapes begin to form.",
+      "4. Immediately prune out any shoots or grape clusters that begin to show the brown spotting."
+    ]
+  },
+  "severity_level": "High",
+  "spread_risk": "Fast",
+  "additional_farmer_tips": "It only takes a few days of rain for black rot to wipe out a vineyard. Always remove those hard black 'mummy' grapes in the winter—that is where the disease sleeps!"
+}

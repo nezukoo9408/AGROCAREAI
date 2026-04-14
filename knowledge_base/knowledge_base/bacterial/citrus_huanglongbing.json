@@ -1,0 +1,46 @@
+{
+  "disease_name": "Citrus Huanglongbing (Orange Greening)",
+  "disease_category": "Bacterial",
+  "affected_plant": "Citrus (Orange, Lemon, Lime, etc.)",
+  "short_description": "Citrus greening is a devastating, incurable bacterial disease that slowly kills the tree and makes the fruit bitter, lopsided, and partly green.",
+  "detailed_explanation": {
+    "what_is_it": "Often called HLB (Huanglongbing), this is historically the most devastating citrus disease in the world. Once a tree is infected, the bacteria block the tubes inside the tree that carry nutrients. The tree slowly starves to death, and the fruit it produces before dying is completely inedible.",
+    "cause": "Caused by the bacteria Candidatus Liberibacter asiaticus.",
+    "how_it_spreads": "Unlike other bacteria that splash in the water, this is spread entirely by a tiny insect called the Asian Citrus Psyllid. When the insect feeds on a sick tree, it sucks up the bacteria. When it flies and feeds on a healthy tree, it injects the bacteria perfectly into it."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Displays 'blotchy mottle': A random, asymmetrical yellowing pattern on the leaf. If you draw a line down the middle of the leaf, the yellow patches on one side will NOT match the yellow patches on the other side.",
+    "stem_symptoms": "Entire branches or whole sections of the tree will suffer 'dieback', turning bare and dead.",
+    "fruit_symptoms": "The oranges stay small, grow lopsided (asymmetrical shape), and the bottom half of the orange stays bright green even when ripe. Squeezing the juice reveals a horrible, salty, bitter taste.",
+    "color_changes": "Leaves turn blotchy yellow, fruit stays green.",
+    "spots_patches_curling_wilting": "Asymmetrical yellowing, lopsided green fruit."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Bacteria transmitted purely by a Bug: Asian Citrus Psyllid insect)",
+    "weather_conditions": "Thrives wherever citrus trees and the insect can survive.",
+    "soil_or_water_conditions": "Not related."
+  },
+  "precautions": {
+    "steps_to_prevent": "The only way to prevent the disease is to kill the Asian Citrus Psyllid insect before it bites your tree.",
+    "proper_watering": "Maintain high general tree health.",
+    "soil_care": "Fertilize correctly.",
+    "crop_rotation": "Not applicable.",
+    "hygiene": "NEVER move citrus trees from quarantined areas into areas where the disease doesn't exist.",
+    "climate": "Tropical and subtropical citrus regions (Florida, Texas, California, etc.)."
+  },
+  "treatment": {
+    "organic": "Releasing beneficial parasitic wasps (Tamarixia radiata) that naturally hunt and eat the psyllid insect.",
+    "chemical": "Spraying insecticides directly targeting the Asian Citrus Psyllid. No spray cures the tree itself.",
+    "suggested_fungicides": ["Insecticides specifically targeting Psyllids (Imidacloprid)"],
+    "home_remedies": "None. The tree MUST be destroyed.",
+    "step_by_step": [
+      "1. Routinely inspect your citrus trees for the tiny, 1/8-inch-long jumping insects (psyllids) on new leaf growth.",
+      "2. Look for the tell-tale asymmetrical blotchy-yellow leaves.",
+      "3. If you confirm the disease, you MUST chop down the tree right to the stump and destroy it immediately.",
+      "4. There is no cure. You cannot save the tree. You must remove it so the insects don't spread the disease to neighborhood trees."
+    ]
+  },
+  "severity_level": "High",
+  "spread_risk": "Fast",
+  "additional_farmer_tips": "Citrus greening is one of the biggest threats to agriculture today! If you suspect your tree has this disease in your backyard, you are often legally required to call your local department of agriculture so they can track the disease."
+}

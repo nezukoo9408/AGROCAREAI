@@ -1,0 +1,46 @@
+{
+  "disease_name": "Grape Leaf Blight (Isariopsis Leaf Spot)",
+  "disease_category": "Fungal",
+  "affected_plant": "Grape",
+  "short_description": "Grape leaf blight causes large, irregular brown spots on older grape leaves late in the season, causing them to dry up and fall off early.",
+  "detailed_explanation": {
+    "what_is_it": "It is a late-season fungal disease that primarily attacks the leaves. While it rarely ruins the grape harvest directly since it shows up late, losing leaves early prevents the vine from storing up energy for the winter, weakening it for the next year.",
+    "cause": "Caused by the fungus Pseudocercospora vitis (formerly Isariopsis).",
+    "how_it_spreads": "The fungus overwinters in the fallen dead leaves on the vineyard floor. Heavy rains splash the spores back onto the lower leaves of the vine."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Irregularly shaped, dark red-to-brown spots on the leaves. On the underside of the leaf, the spots might have a grey or dark fuzzy fungal growth.",
+    "stem_symptoms": "Rarely affects the stem directly.",
+    "fruit_symptoms": "Does not normally infect the grapes themselves, but grapes may struggle to sweeten if the vine loses too many leaves.",
+    "color_changes": "Leaves turn brown, dry up entirely, and fall off pre-maturely.",
+    "spots_patches_curling_wilting": "Reddish-brown patchy dead zones on the lower foliage."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Fungus: Pseudocercospora vitis)",
+    "weather_conditions": "Heavy late-summer rains and extended periods of high moisture.",
+    "soil_or_water_conditions": "Poor drainage and weeds creating a humid microclimate at the base of the vine."
+  },
+  "precautions": {
+    "steps_to_prevent": "Aggressively clean up all fallen leaves at the end of autumn.",
+    "proper_watering": "Avoid spraying water onto the leaves.",
+    "soil_care": "Keep the ground clear of tall grass which traps moisture under the vines.",
+    "crop_rotation": "Not applicable.",
+    "hygiene": "Ensure good space between vines and prune off excessive shoots for maximum air circulation.",
+    "climate": "Common in very rainy, humid late-summer regions."
+  },
+  "treatment": {
+    "organic": "Using copper-based fungicides when necessary.",
+    "chemical": "Usually, fungicides sprayed earlier in the season for more severe diseases (like Black Rot or Mildew) naturally control leaf blight.",
+    "suggested_fungicides": ["Captan", "Mancozeb", "Liquid Copper"],
+    "home_remedies": "Manually picking off the first few lower leaves that show spotting to stop the spread upward.",
+    "step_by_step": [
+      "1. Check the lowest, oldest leaves on the vine in mid-to-late summer.",
+      "2. If spotting occurs, remove those lower leaves to improve airspeed.",
+      "3. If predicting a heavy late-summer rain, apply a protective fungicide.",
+      "4. Practice very clean sweeping of the vineyard floor before winter arrives."
+    ]
+  },
+  "severity_level": "Low",
+  "spread_risk": "Moderate",
+  "additional_farmer_tips": "Since this disease shows up so late in the year, many farmers don't even bother spraying for it. Just clean up the dead leaves before winter so it doesn't come back next year!"
+}

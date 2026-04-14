@@ -1,0 +1,46 @@
+{
+  "disease_name": "Peach Bacterial Spot",
+  "disease_category": "Bacterial",
+  "affected_plant": "Peach",
+  "short_description": "Bacterial spot on peach trees causes 'shot-hole' marks on the leaves and severely cracked, deep, ugly blemishes on the peaches.",
+  "detailed_explanation": {
+    "what_is_it": "This is a highly damaging bacterial disease, particularly in humid regions. It ruins the appearance and quality of the peach and weakens the tree over time by forcing it to drop all its leaves midway through the summer.",
+    "cause": "Caused by the bacteria Xanthomonas campestris pathovar pruni.",
+    "how_it_spreads": "The bacteria overwinter inside the tree's twigs and branches. In rainy, windy spring weather, the bacteria ooze out and are blown or splashed onto the newly forming leaves and baby peaches."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Starts as tiny reddish-purple spots. Eventually, the center of these spots dries up and falls out completely, leaving little holes in the leaf that look like the leaf was shot by a shotgun (referred to as 'shot-hole').",
+    "stem_symptoms": "Small, dark oval blisters or cankers can form on the young green twigs.",
+    "fruit_symptoms": "Peaches develop dark, sunken spots over their surface. As the peach grows, these dead spots can't expand, so the peach skin tears open, causing deep, ugly cracks down to the pit.",
+    "color_changes": "Leaves turn intensely yellow around the spots before falling off the tree pre-maturely.",
+    "spots_patches_curling_wilting": "Shot-holes on leaves, severe cracking on fruit."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Bacteria: Xanthomonas campestris pv. pruni)",
+    "weather_conditions": "Warm temperatures accompanied by heavy, driving rainstorms and high wind.",
+    "soil_or_water_conditions": "Trees grown in sandy, poor soils are much more susceptible than those grown in rich, heavy soils."
+  },
+  "precautions": {
+    "steps_to_prevent": "The only reliable prevention method is planting varieties of peach trees that are explicitly 'Bacterial Spot Resistant'.",
+    "proper_watering": "Avoid hitting the leaves or twigs with water.",
+    "soil_care": "Fertilize the tree properly and maintain good soil moisture. Weak trees show symptoms much worse than strong trees.",
+    "crop_rotation": "Not applicable for trees.",
+    "hygiene": "Prune your tree aggressively to let the wind blow through it, allowing the leaves to dry immediately after a rainstorm.",
+    "climate": "Extremely problematic in hot, humid, windy climates."
+  },
+  "treatment": {
+    "organic": "Liquid copper sprays can suppress the disease slightly but not cure it.",
+    "chemical": "Agricultural antibiotic sprays (like Oxytetracycline) or heavy copper formulations are used commercially.",
+    "suggested_fungicides": ["Oxytetracycline", "Fixed Copper"],
+    "home_remedies": "None effective once the fruit spots appear.",
+    "step_by_step": [
+      "1. Plan a copper application in late autumn right when the tree drops its leaves for the winter.",
+      "2. Apply a second preventative copper spray in early spring right before the buds open.",
+      "3. Once the tree is actively growing, continue a light spray rotation of Oxytetracycline or mild copper if the weather is frequently wet.",
+      "4. Ensure your tree gets adequate fertilizer to endure the leaf loss."
+    ]
+  },
+  "severity_level": "High",
+  "spread_risk": "Moderate",
+  "additional_farmer_tips": "Do not plant susceptible peaches next to a busy, dusty road! The microscopic dust and wind actually cause tiny injuries to the peach skin, creating perfect doorways for the bacteria to enter!"
+}

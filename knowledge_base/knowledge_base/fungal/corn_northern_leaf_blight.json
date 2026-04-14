@@ -1,0 +1,46 @@
+{
+  "disease_name": "Corn Northern Leaf Blight",
+  "disease_category": "Fungal",
+  "affected_plant": "Corn",
+  "short_description": "Northern Leaf Blight causes large, long, cigar-shaped grey-green spots on corn leaves, capable of severely cutting down on crop yields if it strikes early.",
+  "detailed_explanation": {
+    "what_is_it": "It is a highly damaging fungal disease that causes huge lesions on corn leaves. The larger the spots get, the less the leaf can generate food for the corn cob. If left untreated, the entire corn stalk can look prematurely dead or grey.",
+    "cause": "Caused by the fungus Exserohilum turcicum.",
+    "how_it_spreads": "The fungus overwinters in the old, dead corn leaves left on the field from the year before. During rainy weather, spores splash up to the lower leaves and gradually blow upward towards the top of the plant."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Very large (1 to 6 inches long) cigar-shaped or elliptical spots. They start grayish-green and dry out to become pale tan.",
+    "stem_symptoms": "The stalk weakness as the plant starves.",
+    "fruit_symptoms": "Ears of corn fail to grow large, yielding shrunken and loose kernels.",
+    "color_changes": "Whole leaves dry up and turn tan, looking burnt or dead.",
+    "spots_patches_curling_wilting": "Massive cigar-shaped dry patches."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Fungus: Exserohilum turcicum)",
+    "weather_conditions": "Moderate temperatures (65-80°F) with long periods of wet weather, rain, or extremely heavy morning dew.",
+    "soil_or_water_conditions": "Farms attempting consecutive corn-on-corn planting with poor drainage are highly susceptible."
+  },
+  "precautions": {
+    "steps_to_prevent": "Use seed hybrids that are specifically bred for Northern Leaf Blight resistance.",
+    "proper_watering": "Reduce over-irrigation during cool or humid days.",
+    "soil_care": "After harvesting the corn, plow the deep stalks and leaves deep into the soil to ensure decomposition.",
+    "crop_rotation": "Absolutely vital. Wait 1 or 2 years planting soybeans or alfalfa before planting corn in that field again.",
+    "hygiene": "N/A for large-scale operations besides proper tillage.",
+    "climate": "Very common in northern, cooler, damp climates."
+  },
+  "treatment": {
+    "organic": "Prevention is key. No highly effective organic rescue treatments exist for large fields.",
+    "chemical": "Folicur, Headline, or Quilt fungicides applied around tasseling time.",
+    "suggested_fungicides": ["Headline (Pyraclostrobin)", "Quilt (Azoxystrobin + Propiconazole)", "Folicur (Tebuconazole)"],
+    "home_remedies": "None for this pathogen due to its aggressiveness.",
+    "step_by_step": [
+      "1. Check the bottommost leaves of the corn frequently. This disease always starts from the bottom up.",
+      "2. If long cigar-shaped lesions are spotted before the corn silk emerges, plan for immediate fungicide application.",
+      "3. Till old residue heavily immediately after harvest.",
+      "4. The next planting season, switch the field to a different crop entirely."
+    ]
+  },
+  "severity_level": "High",
+  "spread_risk": "Fast",
+  "additional_farmer_tips": "The cigar shape is a dead giveaway. Remember, if this disease hits the leaves ABOVE the ear of the corn, you will lose a major portion of your harvest, so treat it quickly if seen early!"
+}

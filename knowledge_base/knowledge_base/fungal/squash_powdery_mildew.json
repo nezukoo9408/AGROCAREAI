@@ -1,0 +1,46 @@
+{
+  "disease_name": "Squash Powdery Mildew",
+  "disease_category": "Fungal",
+  "affected_plant": "Squash",
+  "short_description": "Powdery mildew looks exactly like someone dusted white flour all over the leaves of your squash plants, gradually suffocating and killing the leaves.",
+  "detailed_explanation": {
+    "what_is_it": "It is an extremely common disease affecting squash, pumpkins, and zucchini. The 'white powder' is actually millions of fungal spores. This thick dusting blocks sunlight from reaching the green leaf, effectively starving the plant to death.",
+    "cause": "Caused by the fungi Podosphaera xanthii or Erysiphe cichoracearum.",
+    "how_it_spreads": "The spores are carried very easily on the wind. Unlike most fungi, powdery mildew does NOT need rain to spread; it actually thrives in dry weather as long as the humidity in the air is high."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Starts as small, round, white dusty spots. These rapidly grow together until the entire surface of the leaf looks covered in baby powder.",
+    "stem_symptoms": "The white dusting often travels down the stems as well.",
+    "fruit_symptoms": "Rarely grows directly on the squash itself. However, because the leaves die, the fruit often stops growing or gets terrible sunburn because there is no leaf umbrella to cast shade.",
+    "color_changes": "Covered leaves will eventually turn yellow, then crisp, brown, and snap off.",
+    "spots_patches_curling_wilting": "Noticeable white dusting."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Fungus: Podosphaera xanthii)",
+    "weather_conditions": "Warm weather with high humidity (humid summer days), but no rain.",
+    "soil_or_water_conditions": "Overcrowding the plants where hot air gets trapped between them."
+  },
+  "precautions": {
+    "steps_to_prevent": "Always buy 'PM Tolerant' or 'Powdery Mildew Resistant' seeds.",
+    "proper_watering": "Actually, occasionally spraying the leaves forcefully with water in the morning can wash OFF the spores, as this fungus hates getting wet!",
+    "soil_care": "Do not over-fertilize with nitrogen, which creates lush, vulnerable leaves.",
+    "crop_rotation": "Helpful, but spores blow in from miles away so it won't stop it entirely.",
+    "hygiene": "Plant squash plants far apart in full, blinding sunlight to ensure maximum airflow.",
+    "climate": "Prevalent in mid-to-late summer."
+  },
+  "treatment": {
+    "organic": "Neem oil, Potassium Bicarbonate, or Sulfur dust are highly effective.",
+    "chemical": "Fungicides containing Chlorothalonil or Myclobutanil.",
+    "suggested_fungicides": ["Neem Oil", "Potassium Bicarbonate", "Chlorothalonil", "Sulfur Dust"],
+    "home_remedies": "Mix 1 tablespoon of baking soda, 1/2 teaspoon of liquid dish soap, and 1 gallon of water. Spray heavily on tops and bottoms of leaves.",
+    "step_by_step": [
+      "1. Check the oldest leaves in the center of the plant often for small white dots.",
+      "2. Pluck off the first few infected leaves very carefully so you don't shake the dust off.",
+      "3. Start a weekly spray routine with Neem Oil or a Sulfur-based fungicide.",
+      "4. Make sure to spray at sunset to avoid burning the leaves with oils in the midday sun."
+    ]
+  },
+  "severity_level": "Medium",
+  "spread_risk": "Fast",
+  "additional_farmer_tips": "Nearly everyone who grows squash will eventually see powdery mildew. Pick a sunny, breezy spot to plant your squash, give them plenty of room, and spray early!"
+}

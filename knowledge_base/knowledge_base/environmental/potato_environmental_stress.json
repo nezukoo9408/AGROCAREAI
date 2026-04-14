@@ -1,0 +1,46 @@
+{
+  "disease_name": "Potato Environmental Stress",
+  "disease_category": "Environmental",
+  "affected_plant": "Potato",
+  "short_description": "Environmental stress causes potato plants to produce cracked, oddly shaped, or highly poisonous green potatoes due to heat or poor watering.",
+  "detailed_explanation": {
+    "what_is_it": "Potatoes grow entirely out of sight underground, making them incredibly sensitive to the soil environment. Extreme swings in temperature, water, or sunlight exposure lead to physiological defects in the potato that ruin the harvest without any actual disease involved.",
+    "cause": "Caused by non-living factors: Inconsistent water, wildly fluctuating temperatures, and sunlight hitting the tuber.",
+    "how_it_spreads": "It does not spread. It only happens to potatoes grown in poor conditions."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Leaves may wilt during a severe drought or curl inward if the temperatures exceed 85°F for many days.",
+    "stem_symptoms": "Generally normal, but may die back early in high heat.",
+    "fruit_symptoms": "'Hollow Heart': A star-shaped dark hole right in the center of the potato inside. 'Knobby Potatoes': Potatoes growing smaller ugly potatoes right off their sides. 'Greening': The skin of the potato turns green.",
+    "color_changes": "Only the physical potato skin turning green.",
+    "spots_patches_curling_wilting": "Cracked, knobby, or green potatoes."
+  },
+  "causes": {
+    "biological_or_environmental": "Environmental Stress",
+    "weather_conditions": "Very high soil temperatures or long droughts immediately followed by heavy, flooding rains.",
+    "soil_or_water_conditions": "Not covering the soil thoroughly! If the dirt washes away and the top of the subterranean potato is exposed to the sun, it creates chlorophyll and a toxic chemical called Solanine, turning it green."
+  },
+  "precautions": {
+    "steps_to_prevent": "Plant potatoes in loose, deeply dug, well-draining soil.",
+    "proper_watering": "Potatoes need steady, even moisture. Allowing them to desperately dry out and then flooding them with a hose causes them to rapidly swell and crack, or grow ugly 'knobs'.",
+    "soil_care": "'Hilling' is mandatory! As the potato plant grows taller, you must continuously pile loose dirt or thick straw high up around the base of the stem to ensure no growing potatoes ever see sunlight.",
+    "crop_rotation": "Not totally related, but keeps soil soft.",
+    "hygiene": "N/A",
+    "climate": "Potatoes hate the heat. They grow best in cool, consistent climates."
+  },
+  "treatment": {
+    "organic": "Implementing strict hilling procedures and setting up drip irrigation.",
+    "chemical": "None.",
+    "suggested_fungicides": ["None."],
+    "home_remedies": "None for the plant. If a potato is green, do NOT eat the green part, it will cause severe stomach aches.",
+    "step_by_step": [
+      "1. Ensure you hill the potatoes when the plant reaches 8 inches tall, piling dirt up so only the top 4 inches of leaves show.",
+      "2. Hill again 3 weeks later.",
+      "3. Check soil moisture by sticking your finger into the dirt. It should feel like a wrung-out sponge, never dusty.",
+      "4. If you dig up a potato with 'Hollow Heart' (a hole inside), it is still mostly safe to eat, just slice the hole out. However, strictly throw away any parts of a potato that have turned green."
+    ]
+  },
+  "severity_level": "Medium",
+  "spread_risk": "None",
+  "additional_farmer_tips": "Potatoes are vampires—they must never see the sun! Always make sure your potato beds have a massive pile of dirt or straw covering them so the growing potatoes stay comfortably buried in the cool dark."
+}

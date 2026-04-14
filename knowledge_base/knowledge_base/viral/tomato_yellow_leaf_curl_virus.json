@@ -1,0 +1,46 @@
+{
+  "disease_name": "Tomato Yellow Leaf Curl Virus",
+  "disease_category": "Viral",
+  "affected_plant": "Tomato",
+  "short_description": "TYLCV is a devastating virus spread by whiteflies that severely stunts the plant, turning the leaves bright yellow and curling the edges upward like a cup.",
+  "detailed_explanation": {
+    "what_is_it": "This is one of the most destructive diseases of tomatoes in warm climates. The virus completely halts the growth of the plant. A plant infected while young will likely never produce a single tomato.",
+    "cause": "Caused by the Tomato Yellow Leaf Curl Virus.",
+    "how_it_spreads": "It is NOT spread by touching the plant or by rain. It is spread entirely by a tiny, gnat-like insect called the Silverleaf Whitefly. The whitefly bites an infected weed, then flies over and bites your tomato, injecting the virus."
+  },
+  "symptoms": {
+    "leaf_symptoms": "The leaves aggressively curl UPWARD (shaped like a cup or bowl). The edges and margins of the leaves turn shockingly bright yellow, while the veins might stay green.",
+    "stem_symptoms": "The plant becomes terribly stunted and stops growing taller. The branches become stiff and perfectly upright.",
+    "fruit_symptoms": "If infected early, the flowers will simply fall off and no fruit will ever form. If infected late, the already-grown fruits may ripen fine, but no new ones will appear.",
+    "color_changes": "Intense yellowing specifically on the leaf edges.",
+    "spots_patches_curling_wilting": "Severe upward cupping of leaves and total halting of plant growth."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Virus transmitted purely by a Bug: Silverleaf Whitefly)",
+    "weather_conditions": "Hot, dry weather that causes whitefly populations to explode.",
+    "soil_or_water_conditions": "Not directly related."
+  },
+  "precautions": {
+    "steps_to_prevent": "Plant 'TYLCV Resistant' tomato varieties.",
+    "proper_watering": "Keep the plant generally healthy.",
+    "soil_care": "Control and pull all weeds around the garden, as whiteflies use weeds as hiding spots.",
+    "crop_rotation": "Not fully effective since the insects fly.",
+    "hygiene": "Use reflective silver mulch on the dirt. The bright reflection of the sun confuses the whiteflies and stops them from landing on your plants.",
+    "climate": "Extremely prevalent in tropical, subtropical, and southern hot climates."
+  },
+  "treatment": {
+    "organic": "Hanging yellow sticky traps to catch whiteflies. Spraying Neem oil or insecticidal soap to kill the whiteflies before they bite.",
+    "chemical": "Insecticides containing Imidacloprid to kill the insects carrying the virus.",
+    "suggested_fungicides": ["Insecticides only (Neem Oil, Pyrethrin) - Fungicides will not work."],
+    "home_remedies": "None to cure the virus once it is inside the plant.",
+    "step_by_step": [
+      "1. Gently shake the branches of your tomato plant. If a cloud of tiny white gnats flies up, you have whiteflies.",
+      "2. Treat the whiteflies immediately with insecticidal soap, spraying heavily under the leaves.",
+      "3. If a plant begins to curl upward and turn stark yellow at the edges, the virus is already inside.",
+      "4. Pull up the infected plant and bag it immediately so whiteflies can't bite it and carry the virus to your other healthy tomatoes."
+    ]
+  },
+  "severity_level": "High",
+  "spread_risk": "Fast",
+  "additional_farmer_tips": "Because you can't cure a virus, you have to fight the bug! Hang bright yellow sticky cards above your tomatoes. Whiteflies are attracted to the yellow color and will get stuck to the board before they bite your plants!"
+}

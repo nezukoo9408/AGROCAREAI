@@ -1,0 +1,46 @@
+{
+  "disease_name": "Tomato Target Spot",
+  "disease_category": "Fungal",
+  "affected_plant": "Tomato",
+  "short_description": "Target spot causes decaying, brownish spots with concentric rings not only on the leaves, but deeply sunken into the actual tomato fruit as well.",
+  "detailed_explanation": {
+    "what_is_it": "Target spot is a nasty fungal disease that severely reduces yields. While it mimics early blight on the leaves, it aggressively attacks the tomatoes themselves, rotting them before they can fully ripen and be picked.",
+    "cause": "Caused by the fungus Corynespora cassiicola.",
+    "how_it_spreads": "Typically overwinters on decaying plant matter in the soil and is spread by wind and splashing rain. It requires the leaf or fruit surface to stay completely wet for long periods of time."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Small, pinpoint, water-soaked spots appear on the leaves. These spots grow larger and become brown with a light-colored center. When they get very large, you can see 'target-like' rings.",
+    "stem_symptoms": "Dark brown, oval-shaped lesions can form on the stems.",
+    "fruit_symptoms": "Starts as small, sunken, brown specks on the green or red tomato skin. These specks expand into deep, sunken crater-like spots, heavily pitted with dark rings. The fruit will crack open and rot.",
+    "color_changes": "Leaves turn yellow and are often heavily torn or shredded as the dead spots dry and crack.",
+    "spots_patches_curling_wilting": "Sunken ring-spots specifically on the fruit."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Fungus: Corynespora cassiicola)",
+    "weather_conditions": "Extended periods of high humidity and long hours of wetness (e.g., continual misty rain or heavy dew that refuses to dry during overcast days).",
+    "soil_or_water_conditions": "Poorly draining fields and tightly packed, unpruned plants."
+  },
+  "precautions": {
+    "steps_to_prevent": "Plant specifically 'target spot resistant' varieties and use generous spacing.",
+    "proper_watering": "Avoid all overhead irrigating. Keep the fruit and leaves as dry as possible.",
+    "soil_care": "Bury or burn the old tomato stalks when the season is over.",
+    "crop_rotation": "A strict 3-year crop rotation is highly recommended if you get this disease.",
+    "hygiene": "Prune out unnecessary leaves from the center of the tomato plant to allow massive airflow to speed up the drying process after a rain.",
+    "climate": "Most common in tropical or sub-tropical areas."
+  },
+  "treatment": {
+    "organic": "Using copper-based fungicides when needed.",
+    "chemical": "Fungicides containing Chlorothalonil or Mancozeb.",
+    "suggested_fungicides": ["Chlorothalonil", "Liquid Copper"],
+    "home_remedies": "Pick off spotting fruits as soon as you see them to preserve the rest of the bunch.",
+    "step_by_step": [
+      "1. Examine the fruit for tiny, sunken brown craters as they begin to grow.",
+      "2. If found, pick off and throw away any spotted tomatoes, no matter how small.",
+      "3. Prune away heavily spotted leaves to open up the plant.",
+      "4. Apply fungicide to the entire plant during warm, highly humid stretches of weather."
+    ]
+  },
+  "severity_level": "High",
+  "spread_risk": "Moderate",
+  "additional_farmer_tips": "It's all about keeping the plant dry! Because target spot relies heavily on moisture sitting directly on the tomatoes, simply shaking the excess water off your plants gently after a heavy rain can actually help!"
+}

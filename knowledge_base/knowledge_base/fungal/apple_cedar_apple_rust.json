@@ -1,0 +1,46 @@
+{
+  "disease_name": "Apple Cedar Apple Rust",
+  "disease_category": "Fungal",
+  "affected_plant": "Apple",
+  "short_description": "Cedar apple rust is a unique fungal disease that requires both an apple tree and a nearby cedar tree to survive, causing bright orange spots on apple leaves and fruit.",
+  "detailed_explanation": {
+    "what_is_it": "It is a weird two-host fungal disease. The fungus must spend part of its life on eastern red cedar trees and the other part on apple or crabapple trees. It causes bright, rust-colored spots on the apple tree, which can ruin the fruit and drop the leaves.",
+    "cause": "It is caused by the fungus Gymnosporangium juniperi-virginianae.",
+    "how_it_spreads": "In the spring, wet weather causes weird, orange, jelly-like horns to grow on cedar trees. These horns release spores that wind can carry for miles until they land on apple leaves and infect them."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Develops bright yellow or orange spots on the top side of the leaf. Later, tiny cup-like structures form on the bottom side of the spot.",
+    "stem_symptoms": "Rarely affects apple stems, but on the cedar tree, it causes hard brown galls (round bumps) on the twigs.",
+    "fruit_symptoms": "Similar yellow or orange swollen spots appear on the fruit. The apples may be deformed or stay small and drop early.",
+    "color_changes": "Leaves turn very yellow when spotted and drop from the tree too early.",
+    "spots_patches_curling_wilting": "Vivid orange/rusty patches with red borders."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Fungus: Gymnosporangium juniperi-virginianae)",
+    "weather_conditions": "Needs mild spring temperatures mixed with rainy days to trigger the spores from the cedar trees.",
+    "soil_or_water_conditions": "It travels through the air, so soil conditions do not directly cause it."
+  },
+  "precautions": {
+    "steps_to_prevent": "The absolute best way to stop it is to cut down nearby eastern red cedar trees (within 1 to 2 miles), though this isn't always possible.",
+    "proper_watering": "Water the roots, not the leaves, to prevent a wet environment.",
+    "soil_care": "Standard orchard maintenance.",
+    "crop_rotation": "Not applicable.",
+    "hygiene": "Rake up all fallen apple leaves at the end of the year.",
+    "climate": "Common in areas with both apple orchards and wild cedar forests."
+  },
+  "treatment": {
+    "organic": "Preventive sprays of copper or sulfur starting when apple blossom buds begin to turn pink.",
+    "chemical": "Fungicides containing Myclobutanil or Mancozeb are incredibly effective.",
+    "suggested_fungicides": ["Myclobutanil", "Mancozeb", "Copper Soaps"],
+    "home_remedies": "Cutting the brown galls off of nearby cedar trees during the winter before they turn orange and sprout jelly-horns in the spring.",
+    "step_by_step": [
+      "1. Check any nearby cedar trees in winter for brown, golf-ball-like growths.",
+      "2. If possible, prune those growths off the cedar trees.",
+      "3. Spray your apple trees with a protective fungicide beginning at the 'pink bud' stage (just before flowers open).",
+      "4. Keep spraying every 7-10 days straight through until the rainy spring weather ends and the apples start to grow."
+    ]
+  },
+  "severity_level": "Medium",
+  "spread_risk": "Moderate",
+  "additional_farmer_tips": "If you are planning to plant new apple trees, specifically buy 'Rust-Resistant' varieties! It will save you tons of money and time not having to spray for this disease."
+}

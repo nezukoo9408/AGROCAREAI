@@ -1,0 +1,46 @@
+{
+  "disease_name": "Tomato Leaf Mold",
+  "disease_category": "Fungal",
+  "affected_plant": "Tomato",
+  "short_description": "Tomato leaf mold causes pale yellow patches on the tops of leaves and a fuzzy, dusty, olive-green fungal mold directly underneath.",
+  "detailed_explanation": {
+    "what_is_it": "Leaf mold is a fungal disease that primarily affects the leaves. It usually only happens when tomatoes are grown in tight spaces like greenhouses, high tunnels, or very crowded garden corners because the fungus thrives on stagnant, humid air.",
+    "cause": "Caused by the fungus Passalora fulva.",
+    "how_it_spreads": "Spores easily blow around in the wind or are transferred on your clothes or tools. The key factor is that the fungus thrives perfectly when the humidity is extremely high, even if the leaves themselves don't get wet."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Pale greenish-yellow spots appear on the upper surface of older leaves. Flip the leaf over: under the yellow spots, there will be a velvety, olive-green or grayish-purple fungal layer.",
+    "stem_symptoms": "Rarely affects the stem.",
+    "fruit_symptoms": "Rarely affects the fruit directly unless severe, though blossoms may drop off.",
+    "color_changes": "The leaves turn completely yellow, then brown, and eventually shrivel up. However, they usually stay hanging on the plant instead of dropping off.",
+    "spots_patches_curling_wilting": "Yellow patches with velvety green/gray mold underneath."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Fungus: Passalora fulva)",
+    "weather_conditions": "High relative humidity (over 85%) and warm temperatures, but without direct rain.",
+    "soil_or_water_conditions": "Occurs in places with terrible air circulation (like greenhouses)."
+  },
+  "precautions": {
+    "steps_to_prevent": "Maximize air circulation! Choose leaf mold resistant tomato varieties.",
+    "proper_watering": "Avoid increasing the humidity of the greenhouse; water the soil directly and vent the greenhouse.",
+    "soil_care": "Clean up debris well to prevent the spores from overwintering in the dirt.",
+    "crop_rotation": "Useful in high-tunnel environments.",
+    "hygiene": "Prune out 'suckers' (extra branches) and remove the lowest 12 inches of leaves to let wind blow through the bottom of the plants.",
+    "climate": "Rarely an issue outdoors unless it is a constantly misty, highly humid environment."
+  },
+  "treatment": {
+    "organic": "Using fans to force air circulation. Copper fungicides or Potassium bicarbonate.",
+    "chemical": "Chlorothalonil or Mancozeb.",
+    "suggested_fungicides": ["Copper Fungicide", "Chlorothalonil", "Potassium Bicarbonate"],
+    "home_remedies": "None specific, mostly focus on ventilation.",
+    "step_by_step": [
+      "1. Check the underside of yellowing, older leaves for olive green/purple fuzz.",
+      "2. IMMEDIATELY increase ventilation (roll up greenhouse sides, run fans, prune massive amounts of extra leaves off the plant).",
+      "3. Start removing the infected leaves carefully so you don't shake the dusty spores onto lower leaves.",
+      "4. Apply fungicide to protect the newer top leaves."
+    ]
+  },
+  "severity_level": "Medium",
+  "spread_risk": "Fast",
+  "additional_farmer_tips": "If you are growing in a greenhouse, fans and pruning are your best friends. The wind needs to pull the moisture out of the air to stop leaf mold from growing."
+}

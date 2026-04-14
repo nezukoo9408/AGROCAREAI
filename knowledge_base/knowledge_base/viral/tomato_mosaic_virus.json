@@ -1,0 +1,46 @@
+{
+  "disease_name": "Tomato Mosaic Virus",
+  "disease_category": "Viral",
+  "affected_plant": "Tomato",
+  "short_description": "Tomato Mosaic Virus is a highly contagious virus that drastically stunts plant growth and causes leaves to develop a weird, mottled light-and-dark green 'mosaic' pattern.",
+  "detailed_explanation": {
+    "what_is_it": "This is a serious viral infection. Unlike fungi or bacteria, a virus fundamentally alters the DNA/RNA of the tomato plant's cells. It ruins the plant's ability to grow properly, resulting in twisted leaves, stunted size, and deformed tomatoes.",
+    "cause": "Caused directly by the Tomato Mosaic Virus (or the very closely related Tobacco Mosaic Virus).",
+    "how_it_spreads": "It is spread mechanically! It travels on the hands of gardeners, contaminated gardening shears, or even on clothing. Since it also infects tobacco, smokers who smoke a cigarette and then touch a tomato plant can easily give the plant the virus."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Leaves develop a bizarre 'mosaic' pattern of alternating light green, yellow, and dark green patches. The leaves often grow deformed, wrinkled, or 'fern-like' and incredibly thin.",
+    "stem_symptoms": "Stems may show internal browning if cut open. The entire plant will be noticeably dwarfed.",
+    "fruit_symptoms": "Tomatoes might ripen unevenly, showing green spots that refuse to turn red, or they might develop raised bumps and internal browning.",
+    "color_changes": "Mottled yellow/green coloring on leaves.",
+    "spots_patches_curling_wilting": "Twisted, fern-like leaves with mosaic coloring."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Virus: Tomato Mosaic Virus)",
+    "weather_conditions": "Thrives in all weather, though symptoms are most visible when temperatures are cooler (around 70°F or 21°C).",
+    "soil_or_water_conditions": "Can survive in dead plant roots in the soil for years."
+  },
+  "precautions": {
+    "steps_to_prevent": "Buy seeds that have 'TMV' listed on the packet, meaning they are bred to be resistant.",
+    "proper_watering": "Not related, but keep the plant healthy.",
+    "soil_care": "Do not plant in an area where a previous TMV-infected plant was grown.",
+    "crop_rotation": "Highly recommended.",
+    "hygiene": "WASH YOUR HANDS! Always wash with hot water and strong soap before touching your tomato plants, especially if you use tobacco products. Disinfect all tools.",
+    "climate": "Common worldwide."
+  },
+  "treatment": {
+    "organic": "There is strictly no organic cure for any botanical virus.",
+    "chemical": "There is strictly no chemical cure for any botanical virus.",
+    "suggested_fungicides": ["None. Fungicides only kill fungus, not viruses."],
+    "home_remedies": "None. Complete destruction of the plant is required.",
+    "step_by_step": [
+      "1. Identify the distinct light-and-dark green mosaic pattern or fern-like twisted leaves.",
+      "2. Carefully dig up the entire infected plant, including as much of the root system as possible.",
+      "3. Place the plant in a garbage bag and throw it away in the trash, NEVER the compost.",
+      "4. Vigorously scrub your hands, your shovel, and your shoes with soap and a mild bleach solution."
+    ]
+  },
+  "severity_level": "High",
+  "spread_risk": "Fast",
+  "additional_farmer_tips": "Viruses act just like human viruses—you catch them by touching contaminated things! Washing your garden tools with bleach or rubbing alcohol between seasons is the number one way to stop TMV."
+}

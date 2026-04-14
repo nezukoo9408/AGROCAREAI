@@ -1,0 +1,46 @@
+{
+  "disease_name": "Grape Esca (Black Measles)",
+  "disease_category": "Fungal",
+  "affected_plant": "Grape",
+  "short_description": "Esca, or Black Measles, is a fungal disease that causes strange striped patterns on grape leaves and purplish-black 'measle' spots on the grapes.",
+  "detailed_explanation": {
+    "what_is_it": "Esca is actually a complex disease caused by multiple different wood-rotting fungi living inside the trunk of the vine. Because the trunk is rotting inside, it stops water from reaching the leaves and fruit, causing severe symptoms and eventually killing the vine.",
+    "cause": "Multiple fungi, primarily Phaeomoniella and Phaeoacremonium species.",
+    "how_it_spreads": "The disease primarily enters the vine through open pruning cuts made during cold, damp weather. Once inside, the fungus slowly eats the wood year after year."
+  },
+  "symptoms": {
+    "leaf_symptoms": "A famous 'tiger-stripe' pattern: Areas between the leaf veins turn yellow or red and eventually die to become brown, while the leaf veins stay distinctly green.",
+    "stem_symptoms": "If you were to cut the trunk open, the wood inside would look dark, spongy, and rotten. Sometimes an entire vine will suddenly wilt and die overnight in the hot summer.",
+    "fruit_symptoms": "Small, round, dark purplish-black spots appear on the skin of white or green grapes, giving them a 'measled' appearance.",
+    "color_changes": "Leaves change to striking yellow and bright red stripes.",
+    "spots_patches_curling_wilting": "Tiger-striping on leaves, tiny black dots on grapes."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Fungus deeply rotting the internal wood)",
+    "weather_conditions": "Fungus enters during cool, wet winter pruning. Symptoms show up most dramatically during hot, dry summer days when the vine suddenly needs water and the rotted trunk can't deliver it.",
+    "soil_or_water_conditions": "Not directly related, but drought stress makes the symptoms worse."
+  },
+  "precautions": {
+    "steps_to_prevent": "Delay your winter pruning until late in the dormant season when the weather guarantees to be dry for several weeks.",
+    "proper_watering": "Reduce drought stress on the vine during the hottest part of summer.",
+    "soil_care": "Maintain healthy, well-drained soil.",
+    "crop_rotation": "Not applicable.",
+    "hygiene": "Sterilize pruning tools constantly. Paint over large pruning cuts with a protective pruning paste to seal the wound.",
+    "climate": "Common in older vineyards worldwide."
+  },
+  "treatment": {
+    "organic": "There is no cure for Esca because the fungus lives deep inside the trunk wood.",
+    "chemical": "No chemical sprays can cure the internal rotting.",
+    "suggested_fungicides": ["None directly cure Esca. Trunk sealants and pastes are used preventatively."],
+    "home_remedies": "None.",
+    "step_by_step": [
+      "1. Identify the 'tiger stripe' leaves to confirm the vine is infected.",
+      "2. Mark the sick vine. Because there is no cure, you will have to eventually remove it.",
+      "3. The only potential fix is 'trunk renewal': cutting the entire vine trunk off very close to the ground, below the rotten part, and hoping a new, healthy shoot grows up to replace it.",
+      "4. Burn the rotten trunk."
+    ]
+  },
+  "severity_level": "High",
+  "spread_risk": "Slow",
+  "additional_farmer_tips": "Esca is an old-age disease of grapes. Always prune in dry weather, and never make large, gaping cuts on the trunk without painting tree-wound paste over them!"
+}

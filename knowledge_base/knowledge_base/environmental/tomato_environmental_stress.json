@@ -1,0 +1,46 @@
+{
+  "disease_name": "Tomato Environmental Stress",
+  "disease_category": "Environmental",
+  "affected_plant": "Tomato",
+  "short_description": "Environmental stress isn't a disease at all! It is the plant reacting poorly to extreme heat, confusing watering patterns, or a lack of basic nutrients in the soil.",
+  "detailed_explanation": {
+    "what_is_it": "Many times, a tomato plant looks sick but actually has no bugs, fungi, or bacteria attacking it. Abiotic (environmental) stress occurs when the weather is too hot or cold, the watering is highly inconsistent, or the soil is missing key vitamins like Calcium.",
+    "cause": "Caused by non-living factors: Sun, wind, water fluctuation, and soil nutrients.",
+    "how_it_spreads": "It does not spread from plant to plant. It only affects plants located in the stressful environment."
+  },
+  "symptoms": {
+    "leaf_symptoms": "'Physiological Leaf Roll': The older leaves roll inward like a taco or cigar. However, unlike a virus, the leaves feel completely firm, green, leathery, and healthy. They are just curling to protect themselves from intense sun or drought.",
+    "stem_symptoms": "The stem may look fine, or it may be thin and spindly if sunlight is low.",
+    "fruit_symptoms": "'Blossom End Rot': The bottom of the tomato turns into a flat, black, leathery, sunken patch. Also 'Sunscald': White, papery blisters on the tomato skin where the sun burnt it.",
+    "color_changes": "Only localized changes, such as the black bottom on the tomato.",
+    "spots_patches_curling_wilting": "Inward taco-curling leaves, completely black bottoms on tomatoes, or flowers falling off before setting fruit."
+  },
+  "causes": {
+    "biological_or_environmental": "Environmental Stress",
+    "weather_conditions": "Weeks of extreme heat over 90°F (causes flowers to drop off). Extremely intense sun without cloud cover (causes leaf roll and sunscald).",
+    "soil_or_water_conditions": "Inconsistent watering (letting the soil dry out bone-dry, then flooding it with water) specifically causes Blossom End Rot because the plant can't properly pull calcium from the dirt."
+  },
+  "precautions": {
+    "steps_to_prevent": "Set up a shade cloth over the tomatoes during the hottest weeks of summer to prevent leaf curl and flower drop.",
+    "proper_watering": "Pick a watering schedule and stick to it! Consistency is the golden rule of tomatoes. They want the soil slightly damp all the time, never flooded and never bone-dry.",
+    "soil_care": "Mix compost or crushed eggshells/calcium supplements into the dirt before planting to prevent Blossom End Rot.",
+    "crop_rotation": "Not directly related, but good for soil health.",
+    "hygiene": "Keep plenty of leaves on the plant to act as a sun-umbrella for the developing tomatoes.",
+    "climate": "Common in regions with sudden, violent temperature swings."
+  },
+  "treatment": {
+    "organic": "Providing 30% shade cloths, adding calcium spray to the leaves, and using a watering timer.",
+    "chemical": "None. Chemicals do not fix bad weather.",
+    "suggested_fungicides": ["None."],
+    "home_remedies": "Burying a handful of bone meal or crushed egg shells at the bottom of the planting hole provides excellent slow-release calcium.",
+    "step_by_step": [
+      "1. If leaves are curling inward like a taco but are totally green, don't panic. Water deeply and provide some afternoon shade.",
+      "2. If tomatoes have big black leathery bottoms, pick those off and throw them away.",
+      "3. Set up a soaker hose on a timer so the plant gets the exact same amount of water every single morning.",
+      "4. Apply a liquid calcium foliage spray to correct the deficiency faster."
+    ]
+  },
+  "severity_level": "Low",
+  "spread_risk": "None",
+  "additional_farmer_tips": "If your tomatoes get a black bottom, they are begging for Calcium! Usually, the dirt has plenty of calcium, but the plant can't ' drink' it if the soil is too dry. Consistent watering fixes 90% of tomato problems!"
+}

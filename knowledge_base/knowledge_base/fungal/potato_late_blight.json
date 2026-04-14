@@ -1,0 +1,46 @@
+{
+  "disease_name": "Potato Late Blight",
+  "disease_category": "Fungal",
+  "affected_plant": "Potato",
+  "short_description": "Late blight is a fast-moving, devastating disease that can turn a healthy potato field into black, rotting mush in just a few days.",
+  "detailed_explanation": {
+    "what_is_it": "This is the most dangerous potato disease on earth (famous for causing the Irish Potato Famine). It acts incredibly fast, completely rotting both the foliage leaving it looking burnt, and rotting the potatoes under the soil.",
+    "cause": "Caused by Phytophthora infestans (a water mold that behaves like a fungus).",
+    "how_it_spreads": "Spores travel for many miles on the wind during wet storms. If they land on a wet potato leaf, they infect it immediately. They are also washed off the leaves down into the soil to rot the tubers."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Starts as large, water-soaked, pale-green or brown grease spots. In high humidity, a fuzzy white mold ring grows on the underside of these spots.",
+    "stem_symptoms": "Dark brown or purplish-black solid patches appear on the stems. Stems become weak and easily snap.",
+    "fruit_symptoms": "Potato tubers develop purple/brown patches on the skin. Inside, the potato has an awful reddish-brown, grainy, dry rot that eventually turns completely to mush.",
+    "color_changes": "The entire plant quickly turns wet, black, and slimy, almost as if hit by a severe frost.",
+    "spots_patches_curling_wilting": "Greasy, wet, dark patches spreading uncontrollably."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Oomycete/Fungus: Phytophthora infestans)",
+    "weather_conditions": "Cool nights and warm, extremely damp/rainy days. It needs intense moisture to survive.",
+    "soil_or_water_conditions": "Poorly draining fields cause it to rapidly wipe out the potatoes underground."
+  },
+  "precautions": {
+    "steps_to_prevent": "You MUST plant certified disease-free seed potatoes. Never plant potatoes bought from a grocery store.",
+    "proper_watering": "Avoid any overhead watering. Do everything possible to keep the leaves dry.",
+    "soil_care": "Ensure excellent drainage. 'Hilling' (piling more dirt up around the stem) helps protect the tubers underground from being reached by spores.",
+    "crop_rotation": "Burn or throw away any 'volunteer' potatoes that sprout up randomly from last year.",
+    "hygiene": "If an outbreak happens, pull the plants and put them in a sealed trash bag immediately. Do not compost.",
+    "climate": "Thrives in cool, extremely wet environments."
+  },
+  "treatment": {
+    "organic": "Consistent copper-based sprays can prevent it, but once it starts, organic methods will fail.",
+    "chemical": "Chlorothalonil, Mancozeb, or specialized systemic fungicides.",
+    "suggested_fungicides": ["Chlorothalonil", "Mancozeb", "Liquid Copper (Preventative)"],
+    "home_remedies": "None. Immediate destruction of the plant is necessary.",
+    "step_by_step": [
+      "1. Check the weather. If extended periods of cold rain are coming, apply preventative sprays.",
+      "2. Monitor the leaves daily in high-risk weather. If greasy, molding spots are found, immediately dig up and destroy the plant.",
+      "3. Spray surrounding healthy plants aggressively with chemical fungicides.",
+      "4. Do not harvest potatoes from infected plants, they will rot in your storage pantry and smell terrible."
+    ]
+  },
+  "severity_level": "High",
+  "spread_risk": "Fast",
+  "additional_farmer_tips": "Late Blight is an emergency! If you identify it, you must destroy the sick plants immediately to save your neighbors from catching it too."
+}

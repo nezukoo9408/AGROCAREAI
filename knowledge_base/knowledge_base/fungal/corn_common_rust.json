@@ -1,0 +1,46 @@
+{
+  "disease_name": "Corn Common Rust",
+  "disease_category": "Fungal",
+  "affected_plant": "Corn",
+  "short_description": "Common rust causes raised, reddish-brown spots (pustules) on both sides of corn leaves, stealing nutrients from the plant.",
+  "detailed_explanation": {
+    "what_is_it": "Corn common rust is a fungal disease that is easy to identify. It behaves like millions of tiny parasites, stealing nutrients from the corn leaves. While it rarely destroys an entire harvest, it can slow plant growth down significantly.",
+    "cause": "Caused by the fungus Puccinia sorghi.",
+    "how_it_spreads": "The spores do not survive cold winters. Instead, the spores blow in on wind currents from warmer southern climates. Rain and wind spread them across fields rapidly."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Small, oval, raised bumps (pustules) appear on the top and bottom of the leaves. They contain a reddish-brown, cinnamon-colored dusty powder.",
+    "stem_symptoms": "Pustules can sometimes form on the stalk or the husks of the corn ear.",
+    "fruit_symptoms": "Generally unaffected directly, but lack of energy from ruined leaves makes ears smaller.",
+    "color_changes": "Leaves can turn yellow and dry up if the rust coverage is severe.",
+    "spots_patches_curling_wilting": "Rusty, blister-like spots that burst open to release reddish powder."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Fungus: Puccinia sorghi)",
+    "weather_conditions": "Cool temperatures (60-70°F) accompanied by high humidity, cloudy days, and light rains or heavy dew.",
+    "soil_or_water_conditions": "Can happen anywhere weather permits; not specifically tied to bad soil."
+  },
+  "precautions": {
+    "steps_to_prevent": "Most modern commercial corn seeds have built-in genetic resistance to common rust.",
+    "proper_watering": "Avoid evening watering; let the plants dry before nighttime.",
+    "soil_care": "Fertilize correctly; plants weak from poor nutrition suffer worse from rust.",
+    "crop_rotation": "Helpful for general health, but since rust blows in on wind from other regions, rotation won't stop it completely.",
+    "hygiene": "Keep the area weed-free.",
+    "climate": "Common in cooler growing regions or early in the growing season."
+  },
+  "treatment": {
+    "organic": "Liquid copper fungicides or neem oil early on can suppress it in small garden patches.",
+    "chemical": "Fungicides such as Pyraclostrobin or Tebuconazole.",
+    "suggested_fungicides": ["Tebuconazole", "Azoxystrobin", "Copper Fungicide"],
+    "home_remedies": "Sulfur dusting on leaves, though impractical for large farms.",
+    "step_by_step": [
+      "1. Inspect the corn leaves early in the season. Look for orange/red dust on your fingers when you rub leaves.",
+      "2. Because it often arrives early when the plant is young, early application of fungicide is very effective.",
+      "3. For a small patch, immediately snip off and bag up the first few infected leaves you see.",
+      "4. Ensure your corn gets an adequate dose of nitrogen fertilizer to outgrow the damage."
+    ]
+  },
+  "severity_level": "Low",
+  "spread_risk": "Moderate",
+  "additional_farmer_tips": "Don't panic if you see a little bit of rust! Most newer corn varieties can handle a mild rust infection perfectly fine without the expensive need for chemical sprays."
+}

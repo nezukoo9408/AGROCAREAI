@@ -1,0 +1,46 @@
+{
+  "disease_name": "Tomato Early Blight",
+  "disease_category": "Fungal",
+  "affected_plant": "Tomato",
+  "short_description": "Early blight causes brown 'bullseye' spots on the lower, older leaves of tomato plants, causing them to turn yellow and die off.",
+  "detailed_explanation": {
+    "what_is_it": "It is an incredibly common disease that slowly works its way up the tomato plant starting from the dirt. It slowly starves the plant of energy and makes the tomatoes susceptible to sun damage.",
+    "cause": "Caused by the fungus Alternaria linariae (or Alternaria solani).",
+    "how_it_spreads": "The fungus lives in the soil and old plant debris. When heavy rains hit the ground, water splashes the soil (and the fungal spores) up onto the lowest leaves of the tomato plant."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Round, brown spots measuring up to half an inch across. Inside the spot, you can see dark concentric rings that look just like a shooting target or bullseye.",
+    "stem_symptoms": "Dark, sunken spots with rings may form on the stem just above the soil line.",
+    "fruit_symptoms": "Occasionally causes dark, leathery, sunken spots near the top (stem end) of the tomato.",
+    "color_changes": "The infected leaves quickly turn a bright, sickly yellow, dry up, and fall off.",
+    "spots_patches_curling_wilting": "Bullseye spots surrounded by large yellow halos."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Fungus: Alternaria linariae)",
+    "weather_conditions": "Warm, humid days followed by cool nights, especially with heavy morning dews.",
+    "soil_or_water_conditions": "Plants that are weak from poor soil, under-watering, or heavy fruiting are infected much easier."
+  },
+  "precautions": {
+    "steps_to_prevent": "Put down a thick layer of mulch (like straw or wood chips) around the base of the plant to prevent dirt from splashing onto the leaves.",
+    "proper_watering": "Always water directly at the base of the plant (the soil). Do not use an overhead sprinkler.",
+    "soil_care": "Fertilize regularly to keep the plant strong enough to fight off mild infections.",
+    "crop_rotation": "Do not plant tomatoes in the same spot you planted tomatoes or potatoes last year.",
+    "hygiene": "Pinch off the lowest branches of the tomato plant so no leaves are touching the ground.",
+    "climate": "Common in all climates but thrives during humid summers."
+  },
+  "treatment": {
+    "organic": "Preventative liquid copper sprays, or spraying Serenade (beneficial bacteria).",
+    "chemical": "Fungicides containing Chlorothalonil.",
+    "suggested_fungicides": ["Liquid Copper", "Chlorothalonil", "Mancozeb"],
+    "home_remedies": "Pick off the spotted leaves immediately and throw them in the trash, not the compost.",
+    "step_by_step": [
+      "1. Keep a close eye on the lowest leaves starting midway through the summer.",
+      "2. Pluck off the spotted yellow leaves to slow down the upward spread of the disease.",
+      "3. Apply a layer of mulch if you haven't already.",
+      "4. Begin spraying a fungicide every 7-10 days."
+    ]
+  },
+  "severity_level": "Medium",
+  "spread_risk": "Moderate",
+  "additional_farmer_tips": "Early blight is almost inevitable in many gardens. The trick is simply slowing it down! By mulching and removing bottom leaves, you can easily get a full harvest before the disease reaches the top of the plant."
+}

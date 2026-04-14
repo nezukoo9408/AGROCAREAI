@@ -1,0 +1,46 @@
+{
+  "disease_name": "Tomato Septoria Leaf Spot",
+  "disease_category": "Fungal",
+  "affected_plant": "Tomato",
+  "short_description": "Septoria leaf spot covers tomato leaves in dozens of tiny, distinct circular dots with grey centers, working its way from the bottom up.",
+  "detailed_explanation": {
+    "what_is_it": "It is a highly destructive disease of the foliage (leaves). It is often confused with blight, but Septoria rarely ever touches the actual tomato fruit. It aggressively attacks the leaves, destroying them so thoroughly that the sun brutally burns the unprotected tomatoes.",
+    "cause": "Caused by the fungus Septoria lycopersici.",
+    "how_it_spreads": "The fungus overwinters on old tomato leaves or weeds. Heavy rain splashing on the dirt shoots the spores onto the lowest tomato branches."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Many small, perfectly circular spots (about 1/16 to 1/8 inch across). The spots have a dark brown edge and a tan/grey center. Inside the grey center, you can often see tiny black pimples (the fungal spores).",
+    "stem_symptoms": "Tiny spots can occasionally appear on the stems and blossoms.",
+    "fruit_symptoms": "Rarely ever spots the fruit. However, exposed fruits will get sunscald.",
+    "color_changes": "When heavily spotted, the leaf quickly turns completely yellow, dries out, and falls entirely off the plant.",
+    "spots_patches_curling_wilting": "Looks like the leaf was hit by dozens of tiny dark shotgun pellets with grey centers."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Fungus: Septoria lycopersici)",
+    "weather_conditions": "Warm weather mixed with high rainfall and heavy humidity.",
+    "soil_or_water_conditions": "Exposed dirt around the plant that allows rain to easily splash mud up onto the lowest leaves."
+  },
+  "precautions": {
+    "steps_to_prevent": "Applying a thick layer of straw or wood mulch to the ground stops the rain from splashing mud, entirely preventing the initial infection.",
+    "proper_watering": "Soaker hoses or drip irrigation ONLY. No overhead watering.",
+    "soil_care": "Clean the bed thoroughly in the winter.",
+    "crop_rotation": "Rotate crops and control weeds (like nightshade or horsenettle) which harbor the disease nearby.",
+    "hygiene": "Snip off the lowest hanging branches of the tomato so they are physically far away from the wet dirt.",
+    "climate": "Widespread across most humid summer regions."
+  },
+  "treatment": {
+    "organic": "Preventative liquid copper sprays.",
+    "chemical": "Fungicides featuring Chlorothalonil or Mancozeb are excellent at stopping the spread.",
+    "suggested_fungicides": ["Chlorothalonil", "Mancozeb", "Liquid Copper Fungicide"],
+    "home_remedies": "Aggressive, daily removal of ANY spotted leaf is often enough to save the garden.",
+    "step_by_step": [
+      "1. Differentiate it from early blight: Septoria dots are tiny, numerous, and grey in the center without rings.",
+      "2. Carefully pinch off every infected, yellowing leaf and throw them in a garbage bag.",
+      "3. Don't touch the plants when they are wet with rain or morning dew, you will spread the spores.",
+      "4. Apply a protective fungicide underneath and on top of the remaining green leaves to coat them."
+    ]
+  },
+  "severity_level": "High",
+  "spread_risk": "Moderate",
+  "additional_farmer_tips": "Septoria's worst enemy is mulch! If the rain hits soft straw instead of hard dirt, the fungus can never bounce up onto the leaves in the first place."
+}

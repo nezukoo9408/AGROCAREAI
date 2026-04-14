@@ -1,0 +1,46 @@
+{
+  "disease_name": "Tomato Late Blight",
+  "disease_category": "Fungal",
+  "affected_plant": "Tomato",
+  "short_description": "Late blight is the most aggressive and destructive tomato disease, capable of rotting a healthy plant and all its tomatoes into stinking black mush in just a few days.",
+  "detailed_explanation": {
+    "what_is_it": "Late blight is treated as a severe emergency. It wipes out leaves, stems, and the tomatoes themselves. It strikes incredibly fast and smells horrible. When you see late blight, the plant must be destroyed to save others.",
+    "cause": "Caused by Phytophthora infestans (a water mold similar to a fungus).",
+    "how_it_spreads": "Spores travel on the wind during severe, wet storms from miles away. It requires living plant tissue to survive."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Large, irregular, water-soaked, dark-green to brown patches. In the early morning humidity, look for a fuzzy white mold growing on the underside of these patches.",
+    "stem_symptoms": "Dark brown or purplish-black solid patches on the stem. The stem becomes brittle and dies above the spot.",
+    "fruit_symptoms": "Large, greasy-looking, brown, mottled, leathery spots appear on the skin of both green and red tomatoes. The tomato quickly rots.",
+    "color_changes": "The plant turns completely dark, shriveled, and dead (appearing like it was burned by fire or heavy frosting).",
+    "spots_patches_curling_wilting": "Greasy, rapidly expanding dark spots."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Oomycete/Fungus: Phytophthora infestans)",
+    "weather_conditions": "Cool nights combined with continuous rainy, damp, heavily wet, and cloudy days.",
+    "soil_or_water_conditions": "Poor drainage and lack of sunlight."
+  },
+  "precautions": {
+    "steps_to_prevent": "Ensure excellent sunlight and spacing so plants dry immediately after rains.",
+    "proper_watering": "Avoid overhead watering entirely.",
+    "soil_care": "Don't let tomatoes sit in pools of water.",
+    "crop_rotation": "Because it doesn't overwinter in dead soil (needs living tissue like a potato tuber), just ensure there are no 'volunteer' stray potato/tomato plants from last year.",
+    "hygiene": "Track local agricultural reports. If late blight is in your county, apply preventative sprays immediately.",
+    "climate": "Cool, excessively rainy climates."
+  },
+  "treatment": {
+    "organic": "Strictly preventative copper sprays.",
+    "chemical": "Chlorothalonil applied before the disease arrives.",
+    "suggested_fungicides": ["Chlorothalonil", "Liquid Copper"],
+    "home_remedies": "None. Cure is impossible once heavily infected.",
+    "step_by_step": [
+      "1. Act fast. If greasy spots and white fuzz appear under the leaves, confirm the diagnosis.",
+      "2. Immediately rip the entire plant out along with the tomatoes.",
+      "3. Place the plant in a thick black plastic garbage bag, tie it shut, and put it in the hot sun to kill the spores before throwing it away.",
+      "4. Thoroughly spray all surrounding plants to prevent the spread."
+    ]
+  },
+  "severity_level": "High",
+  "spread_risk": "Fast",
+  "additional_farmer_tips": "Do not compost a plant with late blight! The disease can survive and destroy your whole garden next year. Bag it and trash it!"
+}

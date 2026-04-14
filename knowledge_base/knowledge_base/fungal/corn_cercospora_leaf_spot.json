@@ -1,0 +1,46 @@
+{
+  "disease_name": "Corn Cercospora Leaf Spot",
+  "disease_category": "Fungal",
+  "affected_plant": "Corn",
+  "short_description": "Also known as Gray Leaf Spot, this disease causes rectangular, greyish-brown spots on corn leaves and greatly reduces crop yield.",
+  "detailed_explanation": {
+    "what_is_it": "It is a severe fungal disease of corn worldwide. The fungus destroys the green parts of the leaf, stopping the corn from making enough food through photosynthesis. This results in small, unfilled corn ears and overall weak plants.",
+    "cause": "Caused by the fungus Cercospora zeae-maydis.",
+    "how_it_spreads": "The fungus overwinters on old corn stalks and leftover debris on top of the soil. In warm, highly humid weather, it creates spores that are blown by the wind onto new lower corn leaves, then gradually moves its way up the plant."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Starts as small tan spots that eventually stretch out to become distinct, rectangular gray or brown patches running parallel between the leaf veins.",
+    "stem_symptoms": "The stalk may become weak as the plant dies early, leading to stalk rot and the entire corn plant falling over in the wind.",
+    "fruit_symptoms": "Ears of corn may be very small, lightweight, and not completely filled out with kernels.",
+    "color_changes": "Entire leaves turn gray/brown and die pre-maturely.",
+    "spots_patches_curling_wilting": "Blocky, rectangular patches on foliage."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Fungus: Cercospora zeae-maydis)",
+    "weather_conditions": "Periods of high humidity, heavy morning dews, and warm temperatures.",
+    "soil_or_water_conditions": "Farms that practice \"no-till\" farming (leaving old crop waste on top of the ground) are at highest risk."
+  },
+  "precautions": {
+    "steps_to_prevent": "Plant resistant corn hybrids. This is the single most important prevention strategy.",
+    "proper_watering": "Avoid overlapping overhead sprinklers for too long during warm weather.",
+    "soil_care": "Plowing the leftover corn debris deep into the ground after harvest accelerates decay and kills the fungus.",
+    "crop_rotation": "Wait at least 1-2 years before planting corn in the same field again. Rotate with soybeans or other non-host crops.",
+    "hygiene": "Keep the field clear of extra volunteer weeds.",
+    "climate": "Wet valleys with heavy morning fog are easily targeted by this disease."
+  },
+  "treatment": {
+    "organic": "Crop rotation and choosing resistant seeds are your main organic protections. Spraying large corn fields naturally is highly difficult.",
+    "chemical": "Foliar fungicides containing Pyraclostrobin or Azoxystrobin applied right before the corn starts making tassels.",
+    "suggested_fungicides": ["Pyraclostrobin", "Azoxystrobin", "Propiconazole"],
+    "home_remedies": "None for large scale. In small gardens, strictly removing infected lower leaves early can slow it down.",
+    "step_by_step": [
+      "1. Scout your fields; check the lower leaves of the corn when the plants are waist-high.",
+      "2. If rectangular grayish spots are seen spreading quickly before the tassel stage, prepare to spray.",
+      "3. Apply an agricultural fungicide according to instructions, generally using high-clearance tractors or crop dusting.",
+      "4. Once harvest is over, practice deep tilling if the disease was severe."
+    ]
+  },
+  "severity_level": "High",
+  "spread_risk": "Fast",
+  "additional_farmer_tips": "Always rotate your crops! Planting corn in the exact same field year after year is a guaranteed recipe for gray leaf spot."
+}

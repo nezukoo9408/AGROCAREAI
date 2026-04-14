@@ -1,0 +1,46 @@
+{
+  "disease_name": "Tomato Bacterial Spot",
+  "disease_category": "Bacterial",
+  "affected_plant": "Tomato",
+  "short_description": "Bacterial spot causes tiny black spots on tomato leaves and raised, scabby blisters directly on the tomato fruits, rotting them from the outside.",
+  "detailed_explanation": {
+    "what_is_it": "Bacterial spot acts very similarly to pepper bacterial spot. It causes the tomato plant's leaves to drop and covers the tomatoes with unsightly, dark scabs. While it rarely completely kills the plant, it makes the tomatoes completely unusable.",
+    "cause": "Caused by several species of Xanthomonas bacteria.",
+    "how_it_spreads": "The bacteria usually arrive on contaminated seeds or seedlings. Once planted, rain or overhead sprinklers vigorously splash the bacteria up from old, dead leaves into the upper healthy portions of the tomato plant."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Tiny, greasy-looking, dark brown to black spots (much smaller than fungal early blight, about 1/8 inch). Sometimes they have a very faint yellow ring around them.",
+    "stem_symptoms": "Small dark dots or cracks can appear on the stem.",
+    "fruit_symptoms": "Starts as small, dark, raised blisters on the green tomatoes. The blisters grow and become very dark, scabby, warty, and rough to the touch. This often leads to secondary rot.",
+    "color_changes": "Leaves turn sickly yellow and drop from the plant.",
+    "spots_patches_curling_wilting": "Raised warty blisters on the tomatoes."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Bacteria: Xanthomonas species)",
+    "weather_conditions": "Hot, highly humid weather accompanied by heavy, driving rainstorms.",
+    "soil_or_water_conditions": "Water splashing off dirty soil onto the leaves."
+  },
+  "precautions": {
+    "steps_to_prevent": "Only plant certified disease-free seeds or seedlings. Use a heavy layer of mulch beneath the plants to stop soil splashing.",
+    "proper_watering": "Never use an overhead sprinkler.",
+    "soil_care": "Keep the ground clear of 'volunteer' tomato plants that pop up from last year's dropped seeds.",
+    "crop_rotation": "Absolutely necessary. Rotate out tomatoes and peppers for 2 or 3 years if you get bacterial spot.",
+    "hygiene": "Do not tie or prune your tomato plants when they are wet with morning dew.",
+    "climate": "Very common in hot, humid summers."
+  },
+  "treatment": {
+    "organic": "Using copper sprays early and often.",
+    "chemical": "A mixture of Copper and Mancozeb is commonly used on large farms.",
+    "suggested_fungicides": ["Copper Bactericide", "Mancozeb"],
+    "home_remedies": "None effective.",
+    "step_by_step": [
+      "1. Because this is bacterial, regular fungal sprays won't work well alone. You must use Copper.",
+      "2. Pluck off heavily yellowed leaves to open up the airflow.",
+      "3. Discard heavily scabbed tomatoes to allow the plant to put energy toward new, healthier fruits.",
+      "4. Thoroughly clean the entire garden bed when the season finishes to prevent over-wintering."
+    ]
+  },
+  "severity_level": "Medium",
+  "spread_risk": "Fast",
+  "additional_farmer_tips": "You can sometimes treat the tomato seeds yourself! Tying the tomato seeds in a cheesecloth bag and soaking them in exactly 122°F (50°C) water for 25 minutes before planting will kill the bacteria hiding inside!"
+}

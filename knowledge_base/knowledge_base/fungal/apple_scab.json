@@ -1,0 +1,46 @@
+{
+  "disease_name": "Apple Scab",
+  "disease_category": "Fungal",
+  "affected_plant": "Apple",
+  "short_description": "Apple scab is a fungal disease that affects apple trees and causes dark, crusty spots on both leaves and fruits.",
+  "detailed_explanation": {
+    "what_is_it": "Apple scab is a very common disease caused by a fungus. It attacks the leaves and the fruits of apple trees, causing them to develop ugly, dark, velvety spots. While it doesn't normally kill the tree, it can completely ruin the fruit harvest and make the tree weak.",
+    "cause": "The disease is caused by a fungus called Venturia inaequalis. It survives the harsh winter inside fallen, infected leaves on the ground.",
+    "how_it_spreads": "When spring arrives and the weather gets wet and rainy, the fungus releases microscopic spores. These spores are blown by the wind or splashed by rain onto newly grown, wet apple leaves and flowers, starting a new infection."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Starts as lighter green spots on the leaves and quickly turns into olive-green or velvety black patches.",
+    "stem_symptoms": "Not commonly affected, but severely infected leaves on the stem may drop off early in the season.",
+    "fruit_symptoms": "Develops dark, black, scabby, rough spots on the skin. Infected fruits may become deformed, crack open, or drop off the tree entirely before they are ripe.",
+    "color_changes": "Leaves turn yellow around the black spots and fall early.",
+    "spots_patches_curling_wilting": "Dark fuzzy patches on leaves, puckered or curled leaves, and cork-like scabby patches on fruit."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Fungus: Venturia inaequalis)",
+    "weather_conditions": "Cool, wet, rainy weather in spring and early summer provides the perfect conditions for the fungus.",
+    "soil_or_water_conditions": "Lack of airflow combined with heavy rain or overhead watering that keeps the tree leaves wet for a long time."
+  },
+  "precautions": {
+    "steps_to_prevent": "Rake up and destroy fallen leaves at the end of every season to remove the fungus's winter home.",
+    "proper_watering": "Water the soil directly at the base of the tree. Avoid getting the leaves wet.",
+    "soil_care": "Keep grass and weeds around the base of the tree cut short to allow airflow.",
+    "crop_rotation": "Not applicable for permanent trees, but do space newly planted trees well apart.",
+    "hygiene": "Prune your trees to keep the branches open, allowing sunlight in to dry the leaves quickly after rain.",
+    "climate": "If you live in a very wet climate, plant disease-resistant apple varieties."
+  },
+  "treatment": {
+    "organic": "Spray neem oil, sulfur sprays, or a liquid copper fungicide early in the spring as the leaves just begin to open.",
+    "chemical": "Use fungicides containing captan or myclobutanil.",
+    "suggested_fungicides": ["Liquid Copper Fungicide", "Captan", "Myclobutanil"],
+    "home_remedies": "A weak spray mixture of baking soda, water, and a few drops of mild liquid dish soap may help slow the spread if caught early.",
+    "step_by_step": [
+      "1. Remove and throw away heavily infected leaves and fallen fruit to stop the spread.",
+      "2. Check if a protective spray is needed (best done right before heavy spring rains).",
+      "3. Apply organic or chemical spray exactly as the label says, covering both the tops and bottoms of the leaves.",
+      "4. Make sure your pruning clippers are cleaned with rubbing alcohol before and after use."
+    ]
+  },
+  "severity_level": "Medium",
+  "spread_risk": "Fast",
+  "additional_farmer_tips": "Always keep the area around your trees clean! Dry leaves are healthy leaves, so remember to water at the base of the plant in the morning so any wet parts can dry up in the afternoon sun."
+}

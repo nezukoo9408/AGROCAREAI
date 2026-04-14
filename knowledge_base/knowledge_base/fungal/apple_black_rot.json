@@ -1,0 +1,46 @@
+{
+  "disease_name": "Apple Black Rot",
+  "disease_category": "Fungal",
+  "affected_plant": "Apple",
+  "short_description": "Apple black rot is a destructive fungal disease that causes rotted spots on apples, leaf spots, and dead patches on branches.",
+  "detailed_explanation": {
+    "what_is_it": "Black rot is a common disease that attacks all parts of the apple tree. It causes 'frog-eye' looking spots on leaves and turns the fruit brownish-black, shriveled, and completely rotten. It can also cause dead patches on the bark, slowly weakening the tree.",
+    "cause": "It is caused by the fungus Botryosphaeria obtusa. It loves warm, wet conditions to thrive.",
+    "how_it_spreads": "The fungus survives winter in dead branches on the tree or in shriveled fruit left hanging (mummies). During rainy weather, spores wash down or blow onto healthy leaves and fruits to infect them."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Starts as tiny purple pimples on leaves that quickly grow into spots with brown centers and purple edges, looking like a frog's eye.",
+    "stem_symptoms": "Branches develop reddish-brown, sunken dead spots (cankers). The bark may crack or peel in these areas.",
+    "fruit_symptoms": "Develops a firm, brown, rotted spot that grows rapidly. The rot often has alternating bands of dark and light rings. Eventually, the whole apple turns black and shrivels up.",
+    "color_changes": "Leaves may turn completely yellow and fall off early.",
+    "spots_patches_curling_wilting": "Frog-eye spots on leaves, and large black rotted patches on fruit."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Fungus: Botryosphaeria obtusa)",
+    "weather_conditions": "Warm and wet weather, usually around late spring and summer.",
+    "soil_or_water_conditions": "Overcrowded trees lacking air flow remain damp longer, creating perfect conditions."
+  },
+  "precautions": {
+    "steps_to_prevent": "Regularly remove dead or diseased wood. Do not leave mummified, shriveled apples on the tree over winter.",
+    "proper_watering": "Avoid overhead sprinklers. Use drip irrigation directly into the soil to keep leaves dry.",
+    "soil_care": "Keep the orchard floor clean of dead twigs.",
+    "crop_rotation": "Not applicable for orchard fruit, but proper spacing is essential.",
+    "hygiene": "Burn or throw away infected branches and fruit. Do not compost infected plant parts.",
+    "climate": "Humid and hot regions are highly prone, so aggressive pruning for air circulation is vital."
+  },
+  "treatment": {
+    "organic": "Using preventive copper sprays can offer some control, but keeping the tree properly pruned is the best organic method.",
+    "chemical": "Fungicides containing Captan or Thiophanate-methyl sprayed from bloom time through the summer.",
+    "suggested_fungicides": ["Captan", "Thiophanate-methyl", "Liquid Copper"],
+    "home_remedies": "None highly effective. Fast removal of infected material is your best home remedy.",
+    "step_by_step": [
+      "1. Cut off and burn any dead or diseased branches at least 6 inches below the visible damage.",
+      "2. Remove and dispose of all rotting fruit and fallen leaves.",
+      "3. Disinfect pruning shears with a 10% bleach solution between each cut.",
+      "4. Apply fungicide repeatedly every 10-14 days during wet, warm weather."
+    ]
+  },
+  "severity_level": "High",
+  "spread_risk": "Moderate",
+  "additional_farmer_tips": "Sanitation is your best weapon. Simply cutting away the dead branches during the winter when the tree is asleep can stop the disease from showing up in the spring!"
+}

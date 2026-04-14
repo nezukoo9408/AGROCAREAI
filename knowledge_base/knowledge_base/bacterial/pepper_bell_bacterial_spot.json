@@ -1,0 +1,49 @@
+{
+  "disease_name": "Pepper Bell Bacterial Spot",
+  "disease_category": "Bacterial",
+  "affected_plant": "Bell Pepper",
+  "short_description": "Bacterial spot aggressively attacks bell peppers, causing dark, water-soaked spots on the leaves and warty, raised bumps on the peppers.",
+  "detailed_explanation": {
+    "what_is_it": "This is one of the most common and damaging diseases for pepper plants. Bacteria attack both the leaves and the developing peppers, causing the plant to drop its leaves and rendering the peppers unsellable due to ugly bumps.",
+    "cause": "Caused by the bacteria Xanthomonas campestris pv. vesicatoria.",
+    "how_it_spreads": "It is often introduced into the garden on infected, contaminated seeds or infected nursery transplants. Once introduced, heavy rains and wind splash the bacteria from one plant onto another."
+  },
+  "symptoms": {
+    "leaf_symptoms": "Starts as small, yellow-green circular patches on the undersides of the leaves. These quickly turn dark brown or black. The center of the spots may dry out and crack.",
+    "stem_symptoms": "Narrow, dark, raised streaks or cankers can appear along the pepper plant stem.",
+    "fruit_symptoms": "The peppers themselves get raised, brown, scabby, rough spots that look like warts spreading across the smooth skin of the bell pepper.",
+    "color_changes": "Infected leaves turn yellow and drop off the plant very quickly, leaving the peppers exposed to severe sunburn (sunscald).",
+    "spots_patches_curling_wilting": "Warty scabs directly on the pepper."
+  },
+  "causes": {
+    "biological_or_environmental": "Biological cause (Bacteria: Xanthomonas vesicatoria)",
+    "weather_conditions": "High humidity, heavy dew covering the plants in the morning, and frequent rain combined with hot temperatures.",
+    "soil_or_water_conditions": "Overhead sprinkler watering is the fastest way to spread this disease across an entire field."
+  },
+  "precautions": {
+    "steps_to_prevent": "Only buy high-quality, certified disease-free pepper seeds, or buy disease-resistant varieties.",
+    "proper_watering": "Only use drip irrigation or water the soil directly. Keep the leaves totally dry.",
+    "soil_care": "Till all plant residue deep into the soil after the harvest to ensure the bacteria die over the winter.",
+    "crop_rotation": "Critically important. Wait at least 2 full years before planting peppers or tomatoes in that same bed.",
+    "hygiene": "Sterilize gardening tools between beds with a light bleach mixture.",
+    "climate": "Hot, muggy summer environments."
+  },
+  "treatment": {
+    "organic": "Using fixed copper sprays before the disease starts spreading.",
+    "chemical": "Generally, copper combined with Mancozeb gives the best control.",
+    "suggested_fungicides": [
+      "Liquid Copper",
+      "Mancozeb (used as a tank mix together)"
+    ],
+    "home_remedies": "Soaking pepper seeds in very hot water (122°F or 50°C) for 25 minutes before planting them strictly kills the bacteria hiding inside the seed.",
+    "step_by_step": [
+      "1. Keep a close eye on your new transplants. If one shows dark spotting early on, pull it out and destroy it immediately to save the others.",
+      "2. Pluck off heavily infected yellow leaves.",
+      "3. Begin applying a copper fungicide spray completely covering the plants, repeating every 7 to 10 days depending on the rain.",
+      "4. Do not harvest or work around the pepper plants while they are wet with rain to avoid rubbing bacteria onto healthy plants."
+    ]
+  },
+  "severity_level": "Medium",
+  "spread_risk": "Fast",
+  "additional_farmer_tips": "Bacterial diseases are tough because standard fungicides don't kill bacteria well! Your best bet is truly keeping the leaves dry and ripping out the first sick plant you see so it doesn't give it to the rest."
+}
